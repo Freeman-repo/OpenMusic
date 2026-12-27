@@ -1,0 +1,33 @@
+<!-- OpenMusic's mark: an open note whose head is the letter O. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.088"
+        android:scaleY="0.088"
+        android:translateX="8.900"
+        android:translateY="7.272">
+        <group
+            android:pivotX="452"
+            android:pivotY="652"
+            android:rotation="-24">
+            <path
+                android:pathData="M276,652 a176,128 0 1,0 352,0 a176,128 0 1,0 -352,0 Z"
+                android:strokeColor="#000000"
+                android:strokeWidth="84" />
+        </group>
+        <path
+            android:pathData="M622,590 L622,268"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round"
+            android:strokeWidth="72" />
+        <path
+            android:pathData="M622,268 C640,372 760,380 744,516"
+            android:strokeColor="#000000"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="72" />
+    </group>
+</vector>
