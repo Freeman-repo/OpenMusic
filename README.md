@@ -2,6 +2,10 @@
 
 A free, open-source Android music player: YouTube Music and the music on your phone, in one app.
 
+**Download:** [OpenMusic-1.1.0.apk](https://github.com/Freeman-repo/OpenMusic/raw/main/apk/OpenMusic-1.1.0.apk) (Android 7 or newer)
+
+SHA-256: `dd5a7b8e0dd886ba96d6f37bbcd8d3d60483ea7d10ba37d390016a6239989946`
+
 OpenMusic is a renamed and changed version of **[InterTune](https://github.com/ItzSkyeYT/InterTune)** 0.13.7,
 which is based on [OuterTune](https://github.com/OuterTune/OuterTune) and [InnerTune](https://github.com/z-huang/InnerTune).
 Nearly all of the code is their work. They do not maintain or support OpenMusic, so please don't report its problems to them.
